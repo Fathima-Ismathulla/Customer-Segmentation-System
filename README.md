@@ -11,7 +11,7 @@ Income,
 Purchase Amount,
 Product Category.
 
-Requirements
+Requirements:
 
 Find:
 
