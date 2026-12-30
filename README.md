@@ -11,8 +11,7 @@ Income,
 Purchase Amount,
 Product Category.
 
-Requirements:
-
+Requirements
 Find:
 
 Customers above age 40.
